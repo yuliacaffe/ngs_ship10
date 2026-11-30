@@ -1928,7 +1928,7 @@
     "type":2,
     "mission":"ダリオ・ルデアン戦（4人制）～♪",
     "rank":"3",
-    "time":"14分02秒",
+    "time":"14分2秒",
     "release":"2026年11月2日",
     "videographer":"ユリア",
     "detail":"メンバー4名で赴いた、高難易度クエスト♪",
@@ -1953,5 +1953,15 @@
     "videographer":"ユリア",
     "detail":"メンバー4名で赴いた期間限定リレーションクエスト♪",
     "link": "https://youtu.be/3QppAJFtXCw"
+  },
+  {
+    "type":2,
+    "mission":"破砕路の想起戦（復刻配信）～♪",
+    "rank":"1",
+    "time":"2分8秒",
+    "release":"2026年11月30日",
+    "videographer":"ユリア",
+    "detail":"メンバー4名で赴いた期間限定リレーションクエスト♪",
+    "link": "https://youtu.be/a5m9wcXmAvM"
   }
 ]
